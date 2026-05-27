@@ -1,16 +1,157 @@
-# React + Vite
+# AI News Analyzer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI News Analyzer is a modern React-based web application that fetches real-time news articles and analyzes them using Google Gemini AI to determine whether the news is trustworthy, suspicious, biased, emotional, or possibly fake.
 
-Currently, two official plugins are available:
+This project was built as a frontend portfolio project to showcase:
+- React.js skills
+- API integration
+- AI integration
+- Modern UI/UX
+- Real-world problem solving
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fetch real-time news articles
+- AI-powered news analysis
+- Trust score detection
+- Fake news probability
+- Bias detection
+- Emotional tone analysis
+- AI-generated summary
+- Search functionality
+- News category filters
+- Responsive UI
+- Dark theme
+- Loading animations
+- Clean and modern design
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React.js
+- Vite
+- Tailwind CSS
+- Axios
+- Google Gemini API
+- NewsAPI
+- Jina AI Reader
+
+---
+
+## Folder Structure
+
+```bash
+src/
+ ├── components/
+ ├── pages/
+ ├── services/
+ ├── hooks/
+ ├── utils/
+ ├── App.jsx
+
+
+
+## Installation
+
+Clone the repository:
+
+git clone https://github.com/YOUR_USERNAME/ai-news-analyzer.git
+
+Go to project folder:
+
+cd ai-news-analyzer
+
+Install dependencies:
+
+npm install
+
+Run development server:
+
+npm run dev
+Environment Variables
+
+Create a .env file in the root folder.
+
+VITE_GEMINI_API=your_gemini_api_key
+VITE_NEWS_API=your_news_api_key
+APIs Used
+NewsAPI
+
+Used to fetch latest news articles.
+
+https://newsapi.org/
+
+Google Gemini API
+
+Used for AI-powered news analysis.
+
+https://ai.google.dev/
+
+Jina AI Reader
+
+Used to extract full article content from article URLs.
+
+https://r.jina.ai/
+
+How It Works
+Fetch news articles from NewsAPI
+Display articles in responsive cards
+User clicks "Analyze News"
+App extracts article content using Jina AI Reader
+Content is sent to Gemini AI
+Gemini AI analyzes the article and returns:
+Trust Score
+Fake Probability
+Political Bias
+Emotional Tone
+Summary
+Final Verdict
+AI Analysis Example
+{
+  "trustScore": "82%",
+  "fakeProbability": "Low",
+  "bias": "Neutral",
+  "tone": "Informative",
+  "summary": "This article discusses...",
+  "verdict": "TRUE"
+}
+Categories
+Technology
+Business
+Sports
+Health
+Science
+Entertainment
+Future Improvements
+Save analyzed news
+AI chatbot
+Voice assistant
+Trending topic analysis
+Multi-language support
+User authentication
+News comparison feature
+Deployment
+
+Frontend deployed using Vercel.
+
+Learning Outcomes
+
+This project helped me learn:
+
+React Hooks
+API integration
+AI integration
+State management
+Responsive UI design
+Component architecture
+Real-world frontend workflows
+Author
+
+Ankush Gawhale
+
+License
+
+This project is for educational and portfolio purposes.
